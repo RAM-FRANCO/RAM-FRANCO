@@ -52,7 +52,7 @@ I build production-grade web apps, mobile solutions, and AI automation systems �
 [![](https://visitcount.itsvg.in/api?id=RAM-FRANCO&icon=10&color=13)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=RAM-FRANCO&theme=0)](https://git-wrapped.com/profiles/RAM-FRANCO)
 <!--
 **RAM-FRANCO/RAM-FRANCO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
